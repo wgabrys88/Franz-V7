@@ -1,6 +1,3 @@
-
-
-```markdown
 # Panel — Dumb Router for VLM Brain Swarms
 
 A minimal routing infrastructure for orchestrating vision-language model (VLM) agents that observe, reason about, and interact with a live screen. Panel is **pure plumbing** — it routes messages between brains, services, and a UI with zero domain knowledge.
@@ -352,8 +349,3 @@ python panel.py observer.py swarm.py
 ```
 
 Panel selects a screen region interactively, launches brains, and begins the observe-analyze-act loop.
-
-## License
-
-MIT
-```
